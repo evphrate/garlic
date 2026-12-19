@@ -1,1 +1,11 @@
+dependencies:
+  librewolf:
+    official_repo: "https://codeberg.org/librewolf/source"
+    codeberg_org: "https://codeberg.org/librewolf"
+    github_mirror: "https://github.com/librewolf-community"
+    website: "https://librewolf.net"
 
+  i2pd:
+    github: "https://github.com/PurpleI2P/i2pd"
+    github_org: "https://github.com/PurpleI2P"
+    website: "https://i2pd.website"
