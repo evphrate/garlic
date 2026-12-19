@@ -1,2 +1,0 @@
-requires-python:>=3.10
-pth:devtools/client/aboutdebugging/test

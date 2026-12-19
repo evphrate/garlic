@@ -1,2 +1,0 @@
-requires-python:>=3.10
-packages.txt:testing/web-platform/sites/wpt-base.txt
