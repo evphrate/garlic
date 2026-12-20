@@ -8,9 +8,9 @@ Garlic is based on [LibreWolf](https://codeberg.org/librewolf/source), which is 
 - [NoScript Security Suite](https://github.com/hackademix/noscript/)
 
 ## Outbounds
-- stormycloud.i2p
-- acetone.i2p
-- false.i2p
+- [StormyCloud](https://www.stormycloud.org/i2p/)
+- Acetone.i2p
+- Bandura.i2p
 
 ## Attribution
 Based on [LibreWolf](https://codeberg.org/librewolf/source). Firefox is a trademark of the Mozilla Foundation.
