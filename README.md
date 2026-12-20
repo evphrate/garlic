@@ -2,10 +2,20 @@
 
 Garlic is based on [LibreWolf](https://codeberg.org/librewolf/source), which is based on Mozilla [Firefox](https://github.com/mozilla-firefox/firefox). The I2P implementation used is [i2pd](https://github.com/PurpleI2P/i2pd) from PurpleI2P.
 
-## Other contributions
+
+## Built-In Extensions
 - [uBlock Origin](https://github.com/gorhill/ublock)
 - [NoScript Security Suite](https://github.com/hackademix/noscript/)
 
+## Outbounds
+- stormycloud.i2p
+- acetone.i2p
+- false.i2p
+
 ## Attribution
 Based on [LibreWolf](https://codeberg.org/librewolf/source). Firefox is a trademark of the Mozilla Foundation.
-Template
+
+## Routing
+<img width="868" height="288" alt="изображение_7666d31d92355189" src="https://github.com/user-attachments/assets/72e2de93-c8ab-48f5-bd85-611ac44d9710" />
+
+## FaQ
